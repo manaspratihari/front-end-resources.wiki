@@ -63,3 +63,25 @@
   * JavaScript Jabber
   * Codepen Radio
   * JAMstack Radio
+
+**Interview Prep:**
+
+  * http://github.com/sudheerj/javascript-interview-questions
+  * http://github.com/leonardomso/33-js-concepts
+  * http://github.com/lydiahallie/javascript-questions
+  * http://github.com/trekhleb/javascript-algorithms
+  * http://github.com/getify/You-Dont-Know-JS
+  * http://github.com/DrkSephy/es6-cheatsheet
+  * http://github.com/ryanmcdermott/clean-code-javascript
+
+**Data Structures and Algorithms:**
+
+  * http://github.com/mgechev/javascript-algorithms
+  * http://github.com/TheAlgorithms/Javascript
+  * http://github.com/trekhleb/javascript-algorithms
+  * http://github.com/amejiarosario/dsa.js-data-structures-algorithms-javascript
+  * http://github.com/amejiarosario/dsa.js-data-structures-algorithms-javascript
+  * http://github.com/humanwhocodes/computer-science-in-javascript
+  * http://github.com/loiane/javascript-datastructures-algorithms
+
+All these contents are from twitter page of Nirbhay Vashisht @nirbhayvashisht. Check out his profile for more JavaScript and Software development related content.
