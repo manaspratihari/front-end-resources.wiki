@@ -30,7 +30,7 @@
   * http://github.com/thejsway/thejsway
   * http://github.com/metagrover/ES6-for-humans
 
-**Guides (Worth Reading) **
+**Guides (Worth Reading)**
 
   * http://github.com/ryanmcdermott/clean-code-javascript
   * http://github.com/leonardomso/33-js-concepts
