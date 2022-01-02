@@ -83,5 +83,3 @@
   * http://github.com/amejiarosario/dsa.js-data-structures-algorithms-javascript
   * http://github.com/humanwhocodes/computer-science-in-javascript
   * http://github.com/loiane/javascript-datastructures-algorithms
-
-All these contents are from twitter page of Nirbhay Vashisht @nirbhayvashisht. Check out his profile for more JavaScript and Software development related content.
