@@ -1,1 +1,1 @@
-![CSS Alignment](file:///Users/manaspratihari/Downloads/Css-Facts.jpeg)
+![CSS Alignment](https://github.com/manaspratihari/front-end-resources/blob/main/Css-Facts.jpeg)
