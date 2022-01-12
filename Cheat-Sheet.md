@@ -1,9 +1,8 @@
-* <a href="htmlcheatsheet.com">HTML Cheat Sheet</a>
-* [HTML Cheat Sheet](htmlcheatsheet.com)
-* [HTML Reference](htmlreference.io)
+* [HTML Cheat Sheet](https://t.co/HOquRovTj3)
+* [HTML Reference](https://t.co/OCvmwhCObJ)
 * [CSS Reference - A free visual guide to CSS](https://cssreference.io)
 * [CSS Cheat Sheet](https://htmlcheatsheet.com/css/)
-* [GRID: A simple visual cheatsheet for CSS Grid Layout](grid.malven.co)
+* [GRID: A simple visual cheatsheet for CSS Grid Layout](https://t.co/e4sK75zZA2)
 * [FLEX: A simple visual cheatsheet for flexbox]( https://flexbox.malven.co)
 * [Online Interactive JavaScript (JS) Cheat Sheet](https://htmlcheatsheet.com/js/)
 * [JavaScript Cheatsheet](https://t.co/Y6BZqRGRBO)
