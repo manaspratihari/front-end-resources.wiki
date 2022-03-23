@@ -11,6 +11,7 @@
   * http://JavaScript30.com
   * http://sololearn.com
   * http://coursera.org
+  * https://javascripttutorial.net/
      
 **Text Guides/Documentation**
   *  http://developer.mozilla.org/en-US/docs/Web/JavaScript
